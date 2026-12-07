@@ -3,7 +3,7 @@
 Monitor diário dos **jogos mais vendidos na Steam Brasil**. Todo dia um robô no GitHub Actions pega o ranking
 da loja, registra o preço de cada jogo e avisa aqui quando algum chega ao **menor preço já registrado**.
 
-**Última atualização:** 06/12/2026 · **Dias monitorados:** 5 (desde 02/12/2026) · **Em promoção no top 20:** 19
+**Última atualização:** 07/12/2026 · **Dias monitorados:** 6 (desde 02/12/2026) · **Em promoção no top 20:** 20
 
 ![Mais vendidos de hoje](assets/precos_hoje.png)
 
@@ -15,22 +15,22 @@ da loja, registra o preço de cada jogo e avisa aqui quando algum chega ao **men
 | 2 | = | [EA SPORTS FC 27](https://store.steampowered.com/app/4080220) | **R$ 171,60** | R$ 429,00 | -60% | R$ 149,50 (02/12/2026) | 🏷️ em promoção |
 | 3 | = | [Cyberpunk 2077](https://store.steampowered.com/app/1091500) | **R$ 59,97** | R$ 199,90 | -70% | R$ 59,97 (02/12/2026) | 🔥 menor preço registrado |
 | 4 | = | [Grand Theft Auto V Enhanced](https://store.steampowered.com/app/3240220) | **R$ 98,95** | R$ 224,90 | -56% | R$ 98,95 (02/12/2026) | 🔥 menor preço registrado |
-| 5 | ▲1 | [Dead by Daylight](https://store.steampowered.com/app/381210) | **R$ 27,99** | R$ 69,99 | -60% | R$ 27,99 (03/12/2026) | 🔥 menor preço registrado |
-| 6 | ▼1 | [Resident Evil Requiem](https://store.steampowered.com/app/3764200) | **R$ 170,43** | R$ 299,00 | -43% | R$ 170,43 (03/12/2026) | 🔥 menor preço registrado |
-| 7 | = | [Resident Evil 4](https://store.steampowered.com/app/2050650) | **R$ 42,25** | R$ 169,00 | -75% | R$ 42,25 (03/12/2026) | 🔥 menor preço registrado |
-| 8 | = | [SILENT HILL f](https://store.steampowered.com/app/2947440) | **R$ 97,97** | R$ 349,90 | -72% | R$ 97,97 (02/12/2026) | 🔥 menor preço registrado |
-| 9 | ▲4 | [Hogwarts Legacy](https://store.steampowered.com/app/990080) | **R$ 24,99** | R$ 249,99 | -90% | R$ 24,99 (02/12/2026) | 🔥 menor preço registrado |
-| 10 | ▲6 | [Capote](https://store.steampowered.com/app/3345950) | **R$ 13,99** | R$ 19,99 | -30% | R$ 13,99 (05/12/2026) | 🔥 menor preço registrado |
-| 11 | ▼2 | [DayZ](https://store.steampowered.com/app/221100) | **R$ 76,05** | R$ 169,00 | -55% | R$ 76,05 (03/12/2026) | 🔥 menor preço registrado |
-| 12 | ▲2 | [Dirt Town](https://store.steampowered.com/app/5275590) | **R$ 63,99** | R$ 79,99 | -20% | R$ 63,99 (04/12/2026) | 🔥 menor preço registrado |
-| 13 | ▼3 | [Monster Hunter Wilds](https://store.steampowered.com/app/2246340) | **R$ 126,75** | R$ 169,00 | -25% | R$ 126,75 (04/12/2026) | 🔥 menor preço registrado |
-| 14 | ▲6 | [SILENT HILL 2](https://store.steampowered.com/app/2124490) | **R$ 97,97** | R$ 349,90 | -72% | R$ 97,97 (02/12/2026) | 🔥 menor preço registrado |
-| 15 | ▲2 | [Warhammer 40,000: Dawn of War IV](https://store.steampowered.com/app/2272360) | **R$ 298,00** | R$ 298,00 | — | R$ 268,20 (02/12/2026) |  |
-| 16 | ▼4 | [Dragon's Dogma 2](https://store.steampowered.com/app/2054970) | **R$ 126,75** | R$ 169,00 | -25% | R$ 126,75 (04/12/2026) | 🔥 menor preço registrado |
-| 17 | ▲1 | [007 First Light](https://store.steampowered.com/app/3768760) | **R$ 149,50** | R$ 299,00 | -50% | R$ 149,50 (02/12/2026) | 🔥 menor preço registrado |
-| 18 | ▼7 | [PRAGMATA](https://store.steampowered.com/app/3357650) | **R$ 170,94** | R$ 259,00 | -34% | R$ 170,94 (04/12/2026) | 🔥 menor preço registrado |
-| 19 | 🆕 | [Split Fiction](https://store.steampowered.com/app/2001120) | **R$ 119,40** | R$ 199,00 | -40% | R$ 119,40 (04/12/2026) | 🔥 menor preço registrado |
-| 20 | ▼1 | [DARK SOULS III](https://store.steampowered.com/app/374320) | **R$ 114,95** | R$ 229,90 | -50% | R$ 114,95 (02/12/2026) | 🔥 menor preço registrado |
+| 5 | = | [Dead by Daylight](https://store.steampowered.com/app/381210) | **R$ 27,99** | R$ 69,99 | -60% | R$ 27,99 (03/12/2026) | 🔥 menor preço registrado |
+| 6 | = | [Resident Evil Requiem](https://store.steampowered.com/app/3764200) | **R$ 170,43** | R$ 299,00 | -43% | R$ 170,43 (03/12/2026) | 🔥 menor preço registrado |
+| 7 | ▲1 | [SILENT HILL f](https://store.steampowered.com/app/2947440) | **R$ 97,97** | R$ 349,90 | -72% | R$ 97,97 (02/12/2026) | 🔥 menor preço registrado |
+| 8 | ▼1 | [Resident Evil 4](https://store.steampowered.com/app/2050650) | **R$ 42,25** | R$ 169,00 | -75% | R$ 42,25 (03/12/2026) | 🔥 menor preço registrado |
+| 9 | = | [Hogwarts Legacy](https://store.steampowered.com/app/990080) | **R$ 24,99** | R$ 249,99 | -90% | R$ 24,99 (02/12/2026) | 🔥 menor preço registrado |
+| 10 | = | [Capote](https://store.steampowered.com/app/3345950) | **R$ 13,99** | R$ 19,99 | -30% | R$ 13,99 (05/12/2026) | 🔥 menor preço registrado |
+| 11 | = | [DayZ](https://store.steampowered.com/app/221100) | **R$ 76,05** | R$ 169,00 | -55% | R$ 76,05 (03/12/2026) | 🔥 menor preço registrado |
+| 12 | ▲1 | [Monster Hunter Wilds](https://store.steampowered.com/app/2246340) | **R$ 126,75** | R$ 169,00 | -25% | R$ 126,75 (04/12/2026) | 🔥 menor preço registrado |
+| 13 | ▼1 | [Dirt Town](https://store.steampowered.com/app/5275590) | **R$ 63,99** | R$ 79,99 | -20% | R$ 63,99 (04/12/2026) | 🔥 menor preço registrado |
+| 14 | ▲3 | [007 First Light](https://store.steampowered.com/app/3768760) | **R$ 149,50** | R$ 299,00 | -50% | R$ 149,50 (02/12/2026) | 🔥 menor preço registrado |
+| 15 | ▲5 | [DARK SOULS III](https://store.steampowered.com/app/374320) | **R$ 114,95** | R$ 229,90 | -50% | R$ 114,95 (02/12/2026) | 🔥 menor preço registrado |
+| 16 | ▼2 | [SILENT HILL 2](https://store.steampowered.com/app/2124490) | **R$ 97,97** | R$ 349,90 | -72% | R$ 97,97 (02/12/2026) | 🔥 menor preço registrado |
+| 17 | ▲1 | [PRAGMATA](https://store.steampowered.com/app/3357650) | **R$ 170,94** | R$ 259,00 | -34% | R$ 170,94 (04/12/2026) | 🔥 menor preço registrado |
+| 18 | 🆕 | [Mortal Kombat 1](https://store.steampowered.com/app/1971870) | **R$ 29,99** | R$ 199,99 | -85% | R$ 29,99 (02/12/2026) | 🔥 menor preço registrado |
+| 19 | ▼3 | [Dragon's Dogma 2](https://store.steampowered.com/app/2054970) | **R$ 126,75** | R$ 169,00 | -25% | R$ 126,75 (04/12/2026) | 🔥 menor preço registrado |
+| 20 | ▼1 | [Split Fiction](https://store.steampowered.com/app/2001120) | **R$ 119,40** | R$ 199,00 | -40% | R$ 119,40 (04/12/2026) | 🔥 menor preço registrado |
 
 > Só entram jogos pagos (os gratuitos não têm preço para garimpar). A coluna ▲▼ compara com o ranking anterior
 > e 🆕 marca quem acabou de entrar. O "menor preço registrado" conta a partir do dia em que o jogo passou a ser
@@ -42,14 +42,13 @@ da loja, registra o preço de cada jogo e avisa aqui quando algum chega ao **men
 | Jogo | Hoje | Preço cheio | Desconto | Menor preço registrado | |
 |---|---:|---:|---:|---:|---|
 | [Blasphemous](https://store.steampowered.com/app/774361) | **R$ 13,39** | R$ 133,90 | -90% | R$ 13,39 (06/12/2026) | 🔥 menor preço registrado |
-| [Mortal Kombat 1](https://store.steampowered.com/app/1971870) | **R$ 29,99** | R$ 199,99 | -85% | R$ 29,99 (02/12/2026) | 🔥 menor preço registrado |
+| [Mortal Kombat 11](https://store.steampowered.com/app/976310) | **R$ 22,99** | R$ 229,99 | -90% | R$ 22,99 (07/12/2026) | 🔥 menor preço registrado |
 | [Batman: Arkham Knight](https://store.steampowered.com/app/208650) | **R$ 17,99** | R$ 89,99 | -80% | R$ 17,99 (06/12/2026) | 🔥 menor preço registrado |
 | [The Witcher 3: Wild Hunt](https://store.steampowered.com/app/292030) | **R$ 63,99** | R$ 159,99 | -60% | R$ 63,99 (02/12/2026) | 🔥 menor preço registrado |
 | [Barotrauma](https://store.steampowered.com/app/602960) | **R$ 57,49** | R$ 114,99 | -50% | R$ 57,49 (02/12/2026) | 🔥 menor preço registrado |
 | [DARK SOULS: REMASTERED](https://store.steampowered.com/app/570940) | **R$ 77,45** | R$ 154,90 | -50% | R$ 77,45 (02/12/2026) | 🔥 menor preço registrado |
 | [Hello Kitty Island Adventure](https://store.steampowered.com/app/2495100) | **R$ 73,72** | R$ 147,45 | -50% | R$ 73,72 (03/12/2026) | 🔥 menor preço registrado |
 | [Street Fighter 6](https://store.steampowered.com/app/1364780) | **R$ 89,50** | R$ 179,00 | -50% | R$ 89,50 (04/12/2026) | 🔥 menor preço registrado |
-| [Mewgenics](https://store.steampowered.com/app/686060) | **R$ 62,29** | R$ 88,99 | -30% | R$ 62,29 (06/12/2026) | 🔥 menor preço registrado |
 | [Palworld](https://store.steampowered.com/app/1623730) | **R$ 62,29** | R$ 88,99 | -30% | R$ 62,29 (04/12/2026) | 🔥 menor preço registrado |
 | [Dressmaker](https://store.steampowered.com/app/4019220) | **R$ 42,77** | R$ 53,47 | -20% | R$ 42,77 (05/12/2026) | 🔥 menor preço registrado |
 | [Queen's Domain](https://store.steampowered.com/app/1799840) | **R$ 51,19** | R$ 63,99 | -20% | R$ 51,19 (06/12/2026) | 🔥 menor preço registrado |
@@ -83,6 +82,7 @@ da loja, registra o preço de cada jogo e avisa aqui quando algum chega ao **men
 | [Sekiro: Shadows Die Twice](https://store.steampowered.com/app/814380) | **R$ 274,00** | R$ 274,00 | — | R$ 274,00 (02/12/2026) |  |
 | [Stardew Valley](https://store.steampowered.com/app/413150) | **R$ 24,99** | R$ 24,99 | — | R$ 24,99 (02/12/2026) |  |
 | [Terraria](https://store.steampowered.com/app/105600) | **R$ 32,99** | R$ 32,99 | — | R$ 32,99 (02/12/2026) |  |
+| [Warhammer 40,000: Dawn of War IV](https://store.steampowered.com/app/2272360) | **R$ 298,00** | R$ 298,00 | — | R$ 268,20 (02/12/2026) |  |
 | [Warhammer 40,000: Space Marine 2](https://store.steampowered.com/app/2183900) | **R$ 199,90** | R$ 199,90 | — | R$ 49,97 (02/12/2026) |  |
 | [just volleyball](https://store.steampowered.com/app/5037200) | **R$ 27,49** | R$ 27,49 | — | R$ 27,49 (05/12/2026) |  |
 
