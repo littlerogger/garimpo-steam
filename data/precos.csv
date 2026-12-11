@@ -567,14 +567,12 @@ data,appid,jogo,preco,preco_original,desconto
 2026-12-11,2399830,ARK: Survival Ascended,55.00,220.00,75
 2026-12-11,1888160,ARMORED CORE VI FIRES OF RUBICON,128.95,257.90,50
 2026-12-11,361420,ASTRONEER,8.89,88.99,90
-2026-12-11,3751950,Assassin's Creed Black Flag Resynced,224.99,299.99,25
 2026-12-11,812140,Assassin's Creed Odyssey,35.99,179.99,80
 2026-12-11,2208920,Assassin's Creed Valhalla,19.99,199.99,90
 2026-12-11,3159330,Assassin’s Creed Shadows,139.99,349.99,60
 2026-12-11,1086940,Baldur's Gate 3,199.99,199.99,0
 2026-12-11,602960,Barotrauma,57.49,114.99,50
 2026-12-11,2807960,Battlefield 6,299.00,299.00,0
-2026-12-11,1478500,Big Walk,44.99,59.99,25
 2026-12-11,7670,BioShock (2007),6.00,29.99,80
 2026-12-11,8870,BioShock Infinite: Legacy Edition,10.50,29.99,65
 2026-12-11,582660,Black Desert,17.46,17.46,0
@@ -588,10 +586,12 @@ data,appid,jogo,preco,preco_original,desconto
 2026-12-11,3751230,Danganronpa 2x2,184.99,184.99,0
 2026-12-11,381210,Dead by Daylight,27.99,69.99,60
 2026-12-11,2344520,Diablo IV,229.90,229.90,0
+2026-12-11,5275590,Dirt Town,63.99,79.99,20
 2026-12-11,4150720,Drunken Goddess Reflux,12.49,12.49,0
 2026-12-11,239140,Dying Light,9.90,99.00,90
 2026-12-11,534380,Dying Light 2 Stay Human: Reloaded Edition,24.90,249.00,90
 2026-12-11,3008130,Dying Light: The Beast,112.05,249.00,55
+2026-12-11,1289670,EA Play,30.00,30.00,0
 2026-12-11,4080220,EA SPORTS FC 27,171.60,429.00,60
 2026-12-11,1245620,Elden Ring,274.50,274.50,0
 2026-12-11,227300,Euro Truck Simulator 2,66.99,66.99,0
@@ -635,4 +635,4 @@ data,appid,jogo,preco,preco_original,desconto
 2026-12-11,292030,The Witcher 3: Wild Hunt,159.99,159.99,0
 2026-12-11,2272360,"Warhammer 40,000: Dawn of War IV",298.00,298.00,0
 2026-12-11,2183900,"Warhammer 40,000: Space Marine 2",199.90,199.90,0
-2026-12-11,3156770,Witchfire,75.59,107.99,30
+2026-12-11,266410,iRacing,36.29,36.29,0
