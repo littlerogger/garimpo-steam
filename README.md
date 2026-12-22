@@ -7,7 +7,7 @@
 Monitor diário dos **jogos mais vendidos na Steam Brasil**. Todo dia um robô no GitHub Actions pega o ranking
 da loja, registra o preço de cada jogo e avisa aqui quando algum chega ao **menor preço já registrado**.
 
-**Última atualização:** 21/12/2026 · **Dias monitorados:** 20 (desde 02/12/2026) · **Em promoção no top 20:** 20
+**Última atualização:** 22/12/2026 · **Dias monitorados:** 21 (desde 02/12/2026) · **Em promoção no top 20:** 20
 
 ## 🎯 Destaques do dia
 
@@ -30,25 +30,25 @@ Nenhum recorde novo hoje.
 | # | Var. | Jogo | Hoje | Preço cheio | Desconto | Menor preço registrado | Status |
 |---:|:--:|---|---:|---:|---:|---:|---|
 | 1 | = | [EA SPORTS FC 27](https://store.steampowered.com/app/4080220) | **R$ 119,60** | R$ 299,00 | -60% | R$ 119,60 (17/12/2026) | ⭐ menor preço registrado |
-| 2 | ▲1 | [Red Dead Redemption 2](https://store.steampowered.com/app/1174180) | **R$ 74,97** | R$ 299,90 | -75% | R$ 74,97 (02/12/2026) | ⭐ menor preço registrado |
-| 3 | ▼1 | [Elden Ring](https://store.steampowered.com/app/1245620) | **R$ 178,42** | R$ 274,50 | -35% | R$ 178,42 (17/12/2026) | ⭐ menor preço registrado |
-| 4 | = | [Sea of Thieves: 2026 Edition](https://store.steampowered.com/app/1172620) | **R$ 27,49** | R$ 109,99 | -75% | R$ 27,49 (17/12/2026) | ⭐ menor preço registrado |
-| 5 | = | [Cyberpunk 2077](https://store.steampowered.com/app/1091500) | **R$ 59,97** | R$ 199,90 | -70% | R$ 59,97 (02/12/2026) | ⭐ menor preço registrado |
-| 6 | = | [Baldur's Gate 3](https://store.steampowered.com/app/1086940) | **R$ 129,99** | R$ 199,99 | -35% | R$ 129,99 (17/12/2026) | ⭐ menor preço registrado |
+| 2 | = | [Red Dead Redemption 2](https://store.steampowered.com/app/1174180) | **R$ 74,97** | R$ 299,90 | -75% | R$ 74,97 (02/12/2026) | ⭐ menor preço registrado |
+| 3 | = | [Elden Ring](https://store.steampowered.com/app/1245620) | **R$ 178,42** | R$ 274,50 | -35% | R$ 178,42 (17/12/2026) | ⭐ menor preço registrado |
+| 4 | ▲2 | [Baldur's Gate 3](https://store.steampowered.com/app/1086940) | **R$ 129,99** | R$ 199,99 | -35% | R$ 129,99 (17/12/2026) | ⭐ menor preço registrado |
+| 5 | ▼1 | [Sea of Thieves: 2026 Edition](https://store.steampowered.com/app/1172620) | **R$ 27,49** | R$ 109,99 | -75% | R$ 27,49 (17/12/2026) | ⭐ menor preço registrado |
+| 6 | ▼1 | [Cyberpunk 2077](https://store.steampowered.com/app/1091500) | **R$ 59,97** | R$ 199,90 | -70% | R$ 59,97 (02/12/2026) | ⭐ menor preço registrado |
 | 7 | = | [Grand Theft Auto V Enhanced](https://store.steampowered.com/app/3240220) | **R$ 74,95** | R$ 149,90 | -50% | R$ 74,95 (07/12/2026) | ⭐ menor preço registrado |
 | 8 | = | [Dead by Daylight](https://store.steampowered.com/app/381210) | **R$ 27,99** | R$ 69,99 | -60% | R$ 27,99 (03/12/2026) | ⭐ menor preço registrado |
-| 9 | ▲5 | [Call of Duty: Modern Warfare 4](https://store.steampowered.com/app/4435490) | **R$ 209,30** | R$ 299,00 | -30% | R$ 209,30 (17/12/2026) | ⭐ menor preço registrado |
+| 9 | 🆕 | [PAYDAY 2](https://store.steampowered.com/app/218620) | **R$ 2,99** | R$ 29,99 | -90% | R$ 2,99 (21/12/2026) | ⭐ menor preço registrado |
 | 10 | = | [Battlefield 6](https://store.steampowered.com/app/2807960) | **R$ 74,75** | R$ 299,00 | -75% | R$ 74,75 (17/12/2026) | ⭐ menor preço registrado |
-| 11 | ▲2 | [Euro Truck Simulator 2](https://store.steampowered.com/app/227300) | **R$ 16,74** | R$ 66,99 | -75% | R$ 16,74 (17/12/2026) | ⭐ menor preço registrado |
-| 12 | = | [Dressmaker](https://store.steampowered.com/app/4019220) | **R$ 42,77** | R$ 53,47 | -20% | R$ 42,77 (05/12/2026) | ⭐ menor preço registrado |
-| 13 | ▼2 | [It Takes Two](https://store.steampowered.com/app/1426210) | **R$ 39,80** | R$ 199,00 | -80% | R$ 39,80 (02/12/2026) | ⭐ menor preço registrado |
-| 14 | ▲3 | [Forza Horizon 6](https://store.steampowered.com/app/2483190) | **R$ 224,25** | R$ 299,00 | -25% | R$ 224,25 (02/12/2026) | ⭐ menor preço registrado |
-| 15 | ▼6 | [Dying Light 2 Stay Human: Reloaded Edition](https://store.steampowered.com/app/534380) | **R$ 24,90** | R$ 249,00 | -90% | R$ 24,90 (10/12/2026) | ⭐ menor preço registrado |
-| 16 | 🆕 | [Marvel’s Spider-Man Remastered](https://store.steampowered.com/app/1817070) | **R$ 99,96** | R$ 249,90 | -60% | R$ 99,96 (18/12/2026) | ⭐ menor preço registrado |
-| 17 | ▼1 | [God of War Ragnarök](https://store.steampowered.com/app/2322010) | **R$ 149,94** | R$ 249,90 | -40% | R$ 149,94 (17/12/2026) | ⭐ menor preço registrado |
-| 18 | ▼3 | [God of War](https://store.steampowered.com/app/1593500) | **R$ 79,96** | R$ 199,90 | -60% | R$ 79,96 (17/12/2026) | ⭐ menor preço registrado |
-| 19 | ▲1 | [Assassin's Creed Valhalla](https://store.steampowered.com/app/2208920) | **R$ 19,99** | R$ 199,99 | -90% | R$ 19,99 (11/12/2026) | ⭐ menor preço registrado |
-| 20 | ▼2 | [Sekiro: Shadows Die Twice](https://store.steampowered.com/app/814380) | **R$ 137,00** | R$ 274,00 | -50% | R$ 137,00 (17/12/2026) | ⭐ menor preço registrado |
+| 11 | ▲6 | [God of War Ragnarök](https://store.steampowered.com/app/2322010) | **R$ 149,94** | R$ 249,90 | -40% | R$ 149,94 (17/12/2026) | ⭐ menor preço registrado |
+| 12 | ▲3 | [Dying Light 2 Stay Human: Reloaded Edition](https://store.steampowered.com/app/534380) | **R$ 24,90** | R$ 249,00 | -90% | R$ 24,90 (10/12/2026) | ⭐ menor preço registrado |
+| 13 | ▼4 | [Call of Duty: Modern Warfare 4](https://store.steampowered.com/app/4435490) | **R$ 209,30** | R$ 299,00 | -30% | R$ 209,30 (17/12/2026) | ⭐ menor preço registrado |
+| 14 | ▼1 | [It Takes Two](https://store.steampowered.com/app/1426210) | **R$ 39,80** | R$ 199,00 | -80% | R$ 39,80 (02/12/2026) | ⭐ menor preço registrado |
+| 15 | ▼1 | [Forza Horizon 6](https://store.steampowered.com/app/2483190) | **R$ 224,25** | R$ 299,00 | -25% | R$ 224,25 (02/12/2026) | ⭐ menor preço registrado |
+| 16 | ▼4 | [Dressmaker](https://store.steampowered.com/app/4019220) | **R$ 42,77** | R$ 53,47 | -20% | R$ 42,77 (05/12/2026) | ⭐ menor preço registrado |
+| 17 | ▲2 | [Assassin's Creed Valhalla](https://store.steampowered.com/app/2208920) | **R$ 19,99** | R$ 199,99 | -90% | R$ 19,99 (11/12/2026) | ⭐ menor preço registrado |
+| 18 | = | [God of War](https://store.steampowered.com/app/1593500) | **R$ 79,96** | R$ 199,90 | -60% | R$ 79,96 (17/12/2026) | ⭐ menor preço registrado |
+| 19 | ▼3 | [Marvel’s Spider-Man Remastered](https://store.steampowered.com/app/1817070) | **R$ 99,96** | R$ 249,90 | -60% | R$ 99,96 (18/12/2026) | ⭐ menor preço registrado |
+| 20 | = | [Sekiro: Shadows Die Twice](https://store.steampowered.com/app/814380) | **R$ 137,00** | R$ 274,00 | -50% | R$ 137,00 (17/12/2026) | ⭐ menor preço registrado |
 
 > Só entram jogos pagos (os gratuitos não têm preço para garimpar). A coluna **Var.** compara com o ranking anterior
 > (▲ subiu, ▼ caiu, = manteve, 🆕 entrou hoje). O "menor preço registrado" conta a partir do dia em que o jogo passou
@@ -68,7 +68,6 @@ Nenhum recorde novo hoje.
 | [Dying Light](https://store.steampowered.com/app/239140) | **R$ 9,90** | R$ 99,00 | -90% | R$ 9,90 (10/12/2026) | ⭐ menor preço registrado |
 | [Hogwarts Legacy](https://store.steampowered.com/app/990080) | **R$ 24,99** | R$ 249,99 | -90% | R$ 24,99 (02/12/2026) | ⭐ menor preço registrado |
 | [ICARUS](https://store.steampowered.com/app/1149460) | **R$ 10,99** | R$ 109,99 | -90% | R$ 10,99 (15/12/2026) | ⭐ menor preço registrado |
-| [PAYDAY 2](https://store.steampowered.com/app/218620) | **R$ 2,99** | R$ 29,99 | -90% | R$ 2,99 (21/12/2026) | 🏷️ em promoção |
 | [REMNANT II](https://store.steampowered.com/app/1282100) | **R$ 19,99** | R$ 199,99 | -90% | R$ 19,99 (11/12/2026) | ⭐ menor preço registrado |
 | [Spyro Reignited Trilogy](https://store.steampowered.com/app/996580) | **R$ 21,99** | R$ 219,90 | -90% | R$ 21,99 (11/12/2026) | ⭐ menor preço registrado |
 | [The Walking Dead: The Telltale Definitive Series](https://store.steampowered.com/app/1449690) | **R$ 13,49** | R$ 134,99 | -90% | R$ 13,49 (07/12/2026) | ⭐ menor preço registrado |
@@ -85,6 +84,7 @@ Nenhum recorde novo hoje.
 | [American Truck Simulator](https://store.steampowered.com/app/270880) | **R$ 16,74** | R$ 66,99 | -75% | R$ 16,74 (17/12/2026) | ⭐ menor preço registrado |
 | [ARK: Survival Ascended](https://store.steampowered.com/app/2399830) | **R$ 55,00** | R$ 220,00 | -75% | R$ 55,00 (09/12/2026) | ⭐ menor preço registrado |
 | [Banishers: Ghosts of New Eden](https://store.steampowered.com/app/1493640) | **R$ 44,97** | R$ 179,90 | -75% | R$ 44,97 (18/12/2026) | ⭐ menor preço registrado |
+| [Euro Truck Simulator 2](https://store.steampowered.com/app/227300) | **R$ 16,74** | R$ 66,99 | -75% | R$ 16,74 (17/12/2026) | ⭐ menor preço registrado |
 | [Resident Evil 4](https://store.steampowered.com/app/2050650) | **R$ 42,25** | R$ 169,00 | -75% | R$ 42,25 (03/12/2026) | ⭐ menor preço registrado |
 | [Warhammer 40,000: Darktide](https://store.steampowered.com/app/1361210) | **R$ 37,48** | R$ 149,95 | -75% | R$ 37,48 (07/12/2026) | ⭐ menor preço registrado |
 | [Warhammer 40,000: Rogue Trader](https://store.steampowered.com/app/2186680) | **R$ 31,24** | R$ 124,99 | -75% | R$ 31,24 (08/12/2026) | ⭐ menor preço registrado |
